@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>porfolio-personnel</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+        body{
+           font-family: 'inter',system-ui,sans-serif;
+           line-height: 1.6;
+           color: var(--text-main);
+           background-color: var(--bg-body);
+        }
+        html{
+            scroll-behavior: smooth;
+        }
+        .container{
+            max-width: 1100px;
+            margin: auto;
+            padding: 80px 20px;
+        }
+        /*navigation*/
+        .navbar{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 5%;
+            background: rgba(var(--bg-body),0.8);
+            backdrop-filter: blur(10px);
+            position: sticky;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+
+        }
+        .nav-links{
+            display: flex;
+            list-style-type: none;
+            gap: 2rem;
+        }
+        .nav-links li{
+            margin-left: 25px;
+
+        }
+        .nav-links a{
+            text-decoration: none;
+            color: var(--text-main);
+            font-weight: 500;
+            transition: var(--transition);
+        }
+        .nav-links a:hover{
+            color: var(--primary-color);
+        }
+        /*structure de section*/
+        .hero{
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: #f9f9f9;
+        }
+        .hero h1{
+            font-size: 3rem;
+            margin-bottom: 10px;
+
+        }
+        .highlight{
+            color: #007bff;
+        }
+        .btn{
+            margin-bottom: 20px;
+            padding: 12px 30px;
+            background: #333;
+            text-decoration: none;
+            color: #fff;
+            border-radius: 5px;
+        }
+        @media(max-width:768px){
+            nav{
+                flex-direction: column;
+                gap: 1rem;
+            }
+            h2{
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!--barre de navigation-->
+    <nav class="navbar">
+        <div class="logo">KIANMENE TCHINDA VIERI CHAMBERLIN</div>
+        <ul class="nav-links">
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#projets">Projets</a></li>
+            <li><a href="#a-propos">A propos</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <!--section Accueil-->
+    <header id="accueil" class="hero">
+        <h1>Bonjour, je suis <span class="highlight">VIERI CHAMBERLIN</span>,Developpeur front-end en devenir passionne par le web et le design base au cameroun</h1>
+        <a href="#projects" class="btn">voir mes projets</a>
+        <div class="hero-img">
+            <img src="" alt="">
+        </div>
+    </header>
+    <!--section projets-->
+    <section id="projets" class="container">
+        <h2 class="section-titles">Mes realisations</h2>
+        <div class="project-grid">
+            <article class="projet-card">
+                <div class="projet d'une horloge">projet 1</div>
+                <img src="" alt="affiche heure">
+            </article>
+        </div>
+    </section>
+</body>
+</html>
